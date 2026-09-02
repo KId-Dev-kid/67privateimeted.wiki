@@ -1,3 +1,5 @@
+
+
 🟩 67 PL — THE STORY
 67 PL didn't start as some huge company.
 
@@ -49,6 +51,7 @@ But 67 PL wasn't only about fixing code.
 We were also making games.
 
 And that created another problem.
+<img width="1837" height="861" alt="Screenshot 2026-09-02 135341" src="https://github.com/user-attachments/assets/348f9464-e970-46e2-9087-04d45eb6ca2a" />
 
 💚 EMERALD
 We kept making small games.
@@ -56,6 +59,7 @@ We kept making small games.
 One here.
 
 Another there.
+
 
 Another project in a completely different folder.
 
@@ -91,6 +95,11 @@ Improving the interface.
 
 And Emerald became the entertainment side of 67 PL.
 
+<img width="1917" height="877" alt="Screenshot 2026-09-02 185734" src="https://github.com/user-attachments/assets/57ba8179-984e-468a-a0e8-7a6b3667857d" />
+<img width="1242" height="600" alt="Screenshot 2026-09-02 185849" src="https://github.com/user-attachments/assets/015ca95a-8bed-425e-a1e3-d198f12dd069" />
+
+
+
 🦈 SHARK
 Then came something completely different.
 
@@ -107,6 +116,8 @@ Players such as:
 Antony
 
 Gavi
+
+
 
 Vinícius Jr.
 
@@ -127,7 +138,7 @@ Maradona
 Pelé
 
 could become part of the card collection.
-
+<img width="291" height="292" alt="Screenshot 2026-09-02 185250" src="https://github.com/user-attachments/assets/63578bcd-1b22-434f-a45a-dd797816cd47" />
 So while Emerald was about playing games, Shark was about collecting football cards.
 
 🏢 67 PL TODAY
@@ -171,4 +182,4 @@ One project at a time.
 
 67 PL
 We build things because we can. 💚
-<img width="1057" height="627" alt="Screenshot 2026-09-01 181737" src="https://github.com/user-attachments/assets/ac0ca504-3bd2-45f4-9a60-51da681cd383" />
+
